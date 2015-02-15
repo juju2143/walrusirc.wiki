@@ -18,6 +18,7 @@ Welcome to the walrusirc wiki! This page should document the progress made to th
 - Integrate log viewer in the main interface
 - Smileys (some weird bug is bugging me?)
 - More options
+- Ignoring, banning, changing topics, opping, etc.
 - Channels (use Socket.IO rooms?)
 - Inline image viewer and uploader?
 - Offline web app
