@@ -11,13 +11,13 @@ Welcome to the walrusirc wiki! This page should document the progress made to th
 - Log viewer
 - Variable scrollback size (uses local storage)
 - Disconnection detection
+- Smileys!
 
 # Todo and bugs
 
 - User list don't show WalrusIRC users
 - Integrate log viewer in the main interface
-- Smileys (some weird bug is bugging me?)
-- More options
+- More options!
 - Ignoring, banning, changing topics, opping, etc.
 - Channels (use Socket.IO rooms?)
 - Inline image viewer and uploader?
