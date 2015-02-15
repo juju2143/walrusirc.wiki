@@ -6,18 +6,16 @@ Welcome to the walrusirc wiki! This page should document the progress made to th
 - Uses [Socket.IO](http://socket.io) for real-time goodness
 - Sleek responsive design with [Bootstrap](http://getbootstrap.com/)
 - Works fine on mobile
-- Colorized usernames and line parsing
+- Colorized usernames and line parsing (links and smileys!)
 - Formatting menu
-- Log viewer
+- Integrated log viewer
 - Variable scrollback size (uses local storage)
 - Disconnection detection
-- Smileys!
 
 # Todo and bugs
 
+- Line history (like readline?)
 - User list don't show WalrusIRC users
-- Integrate log viewer in the main interface
-- More options!
 - Ignoring, banning, changing topics, opping, etc.
 - Channels (use Socket.IO rooms?)
 - Inline image viewer and uploader?
