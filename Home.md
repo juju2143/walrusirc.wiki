@@ -12,7 +12,7 @@ Welcome to the walrusirc wiki! This page should document the progress made to th
 - Variable scrollback size (uses local storage)
 - Disconnection detection
 
-# Todo and bugs
+# Todo, ideas and bugs
 
 - Line history (like readline?)
 - User list don't show WalrusIRC users
