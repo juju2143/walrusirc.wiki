@@ -18,6 +18,7 @@ Welcome to the walrusirc wiki! This page should document the progress made to th
 - User list don't show WalrusIRC users
 - Ignoring, banning, changing topics, opping, etc.
 - Channels (use Socket.IO rooms?)
+- Theming
 - Inline image viewer and uploader?
 - Offline web app
 - Pretty much every OmnomIRC feature
